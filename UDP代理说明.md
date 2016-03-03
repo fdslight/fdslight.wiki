@@ -1,0 +1,1 @@
+在fn_client.py中有一行udp_proxy_subnet，如果需要设置UDP代理，请把需要走代理的机器设置成在这个网段内的IP
