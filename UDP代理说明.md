@@ -1,1 +1,1 @@
-在fn_client.py中有一行udp_proxy_subnet，如果需要设置UDP代理，请把需要走代理的机器设置成在这个网段内的IP
+在fn_client.py中有一行udp_global，如果需要全局UDP代理,请设置成1，该功能原则上应该让不支持UDP打洞的网络支持UDP打洞，如果不需要，那么就是0
