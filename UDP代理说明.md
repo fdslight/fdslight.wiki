@@ -1,1 +1,1 @@
-在fn_client.py中有一行udp_global，如果需要全局UDP代理,请设置成1，该功能原则上应该让不支持UDP打洞的网络支持UDP打洞，如果不需要，那么就是0
+在fn_client.ini文件中的gateway子项中有一行dgram_global_proxy，如果需要全局UDP代理,请设置成1，该功能原则上应该让不支持UDP打洞的网络支持UDP打洞，如果不需要，那么就是0
