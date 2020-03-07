@@ -1,0 +1,1 @@
+首先出口路由器关闭DHCP服务，在部署fdslight的机器上部署isc dhcp server并把DNS服务器和路由器指向部署fdslight的机器即可
